@@ -28,7 +28,7 @@
     <PackageVersion Include="AngleSharp" Version="1.8.2" />
     <PackageVersion Include="AngleSharp.Css" Version="1.1.2" />
     <PackageVersion Include="HarfBuzzSharp" Version="14.2.1.301" />
-    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.301" />
+    <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0.100" />
     <PackageVersion Include="HarfBuzzSharp.NativeAssets.macOS" Version="14.2.1.301" />
     <PackageVersion Include="HarfBuzzSharp.NativeAssets.Win32" Version="14.2.1.301" />
     <PackageVersion Include="SkiaSharp" Version="4.153.1" />

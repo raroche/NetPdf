@@ -31,10 +31,10 @@
     <PackageVersion Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.301" />
     <PackageVersion Include="HarfBuzzSharp.NativeAssets.macOS" Version="14.2.1.301" />
     <PackageVersion Include="HarfBuzzSharp.NativeAssets.Win32" Version="14.2.1.301" />
-    <PackageVersion Include="SkiaSharp" Version="4.153.1" />
+    <PackageVersion Include="SkiaSharp" Version="4.159.0" />
     <PackageVersion Include="SkiaSharp.NativeAssets.Linux" Version="4.153.1" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.macOS" Version="4.153.1" />
-    <PackageVersion Include="SkiaSharp.NativeAssets.Win32" Version="4.153.1" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.macOS" Version="4.159.0" />
+    <PackageVersion Include="SkiaSharp.NativeAssets.Win32" Version="4.159.0" />
   </ItemGroup>
 
   <!-- Test-only dependencies. -->
@@ -55,7 +55,7 @@
          3.x API would only surface as a runtime MissingMethodException. Same major now, so that risk is
          gone; the gap is only within 4.x. RenderingCorpus is still the suite that proves it — if it fails
          after a SkiaSharp bump, suspect this pairing first. -->
-    <PackageVersion Include="PDFtoImage" Version="5.4.0" />
+    <PackageVersion Include="PDFtoImage" Version="6.0.0" />
   </ItemGroup>
 
   <!-- Roslyn / source generator infrastructure. -->
